@@ -11,6 +11,8 @@
 
 ### 📌 Projects
 
+<br>
+
 <a href="https://doah7.github.io/clipviewer-showcase/">
   <img src="assets/clipviewer-card.svg" alt="ClipViewer — 태블릿용 개인 영화 감상 앱" width="100%">
 </a>
