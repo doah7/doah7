@@ -9,22 +9,20 @@
 
 <img src="assets/divider-dots.svg" width="100%">
 
-### 🐾 About
-
-- 🎬 지금 만드는 것 — 태블릿용 개인 영화 감상 앱 **ClipViewer**
-
-<img src="assets/divider-dots.svg" width="100%">
-
 ### 📌 Projects
 
 <a href="https://doah7.github.io/clipviewer-showcase/">
   <img src="assets/clipviewer-card.svg" alt="ClipViewer — 태블릿용 개인 영화 감상 앱" width="100%">
 </a>
 
+<br>
+
 <p align="center">
   <a href="https://doah7.github.io/clipviewer-showcase/"><img src="https://img.shields.io/badge/소개_페이지-A9CBEB?style=flat-square&logoColor=1B2A6B" alt="소개 페이지"></a>
   <a href="https://github.com/doah7/clipviewer-showcase"><img src="https://img.shields.io/badge/저장소-2E5490?style=flat-square&logo=github&logoColor=white" alt="저장소"></a>
 </p>
+
+<br>
 
 <img src="assets/divider-dots.svg" width="100%">
 
