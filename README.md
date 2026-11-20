@@ -13,11 +13,11 @@
 
 <br>
 
-<a href="https://doah7.github.io/clipviewer-showcase/">
-  <img src="assets/clipviewer-card.svg" alt="ClipViewer — 태블릿용 개인 영화 감상 앱" width="100%">
-</a>
-
-<br>
+<p>
+  <a href="https://doah7.github.io/clipviewer-showcase/">
+    <img src="assets/clipviewer-card.svg" alt="ClipViewer — 태블릿용 개인 영화 감상 앱" width="100%">
+  </a>
+</p>
 
 <p align="center">
   <a href="https://doah7.github.io/clipviewer-showcase/"><img src="https://img.shields.io/badge/소개_페이지-A9CBEB?style=flat-square&logoColor=1B2A6B" alt="소개 페이지"></a>
